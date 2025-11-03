@@ -1,0 +1,8 @@
+.env
+
+GEMINI.md
+
+test_queries/
+.idx/
+dist/
+node_modules/

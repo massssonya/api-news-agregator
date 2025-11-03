@@ -1,0 +1,23 @@
+[
+  {
+    "id": "0b27d51d-726a-4266-991f-7b938e9764b3",
+    "name": "Администратор",
+    "email": "admin@news.com",
+    "role": "admin",
+    "password": "$2b$10$Mt5whYuZAyPqAtUiduCrXOP.A3kbRX7k4vJ9vqVsoSOqAftalTkxG"
+  },
+  {
+    "id": "56a374c5-c211-48f5-978b-d845290841d7",
+    "name": "Тестовый пользователь3",
+    "email": "testuser@news.com",
+    "role": "user",
+    "password": "$2b$10$bq/g4npzPIPExTIM0qh8dOORBvrsDwokB/Eqp/eI1kScGujBHj226"
+  },
+  {
+    "id": "b248d652-de97-4cb1-89e4-c49b1cdf488e",
+    "name": "unknown",
+    "email": "vlad@news.com",
+    "role": "user",
+    "password": "$2b$10$w5LB/PPtL5gMz0lImD52A.9TF0vQKn/YVNeMmfXSCWpaV.ZBVIIzi"
+  }
+]

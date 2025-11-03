@@ -1,12 +1,25 @@
+import 'module-alias/register';
+import { configDotenv } from 'dotenv';
+configDotenv();
+
 import express from 'express';
+import cors from 'cors';
+import { authMiddleware, loggerMiddleware } from '@/middleware';
+import { authRouter, newsRouter, sourcesRouter, usersRouter } from '@/routes/v1';
+
 const app = express();
+const PORT = process.env.PORT
 
-app.get('/', (req, res) => {
-  const name = process.env.NAME || 'World';
-  res.send(`Hello ${name}!`);
-});
+app.use(cors());
+app.use(express.json())
 
-const port = parseInt(process.env.PORT || '3000');
-app.listen(port, () => {
-  console.log(`listening on port ${port}`);
+app.use(loggerMiddleware)
+
+app.use('/api/v1/sources', sourcesRouter)
+app.use('/api/v1/news', newsRouter)
+app.use('/api/v1/users', usersRouter)
+app.use('/api/v1/auth', authRouter)
+
+app.listen(PORT, () => {
+  console.log(`🚀 Server running on http://localhost:${PORT}`);
 });

@@ -1,0 +1,114 @@
+[
+    {
+        "id": "vedomosti_main",
+        "sourceId": "vedomosti",
+        "name": "Все новости",
+        "url": "https://www.vedomosti.ru/rss/news",
+        "tags": ["general"]
+    },
+    {
+        "id": "vedomosti_articles",
+        "sourceId": "vedomosti",
+        "name": "Все материалы",
+        "url": "https://www.vedomosti.ru/rss/articles",
+        "tags": ["articles"]
+    },
+    {
+        "id": "vedomosti_last_news",
+        "sourceId": "vedomosti",
+        "name": "Последний номер газеты",
+        "url": "https://www.vedomosti.ru/rss/issue",
+        "tags": ["paper"]
+    },
+    {
+        "id": "vedomosti_characters",
+        "sourceId": "vedomosti",
+        "name": "Действующие лица",
+        "url": "https://www.vedomosti.ru/rss/library/characters",
+        "tags": ["people"]
+    },
+    {
+        "id": "vedomosti_investigations",
+        "sourceId": "vedomosti",
+        "name": "Расследования",
+        "url": "https://www.vedomosti.ru/rss/library/investigations",
+        "tags": ["investigations"]
+    },
+    {
+        "id": "vedomosti_business",
+        "sourceId": "vedomosti",
+        "name": "Бизнес",
+        "url": "https://www.vedomosti.ru/rss/rubric/business",
+        "tags": ["business"]
+    },
+    {
+        "id": "vedomosti_economics",
+        "sourceId": "vedomosti",
+        "name": "Экономика",
+        "url": "https://www.vedomosti.ru/rss/rubric/economics",
+        "tags": ["economics"]
+    },
+    {
+        "id": "vedomosti_finance",
+        "sourceId": "vedomosti",
+        "name": "Финансы",
+        "url": "https://www.vedomosti.ru/rss/rubric/finance",
+        "tags": ["finance"]
+    },
+    {
+        "id": "vedomosti_opinion",
+        "sourceId": "vedomosti",
+        "name": "Мнения",
+        "url": "https://www.vedomosti.ru/rss/rubric/opinion",
+        "tags": [""]
+    },
+    {
+        "id": "vedomosti_politics",
+        "sourceId": "vedomosti",
+        "name": "Политика",
+        "url": "https://www.vedomosti.ru/rss/rubric/politics",
+        "tags": ["politics"]
+    },
+    {
+        "id": "vedomosti_technology",
+        "sourceId": "vedomosti",
+        "name": "Технологии",
+        "url": "https://www.vedomosti.ru/rss/rubric/technology",
+        "tags": ["technology"]
+    },
+    {
+        "id": "vedomosti_realty",
+        "sourceId": "vedomosti",
+        "name": "Недвижимость",
+        "url": "https://www.vedomosti.ru/rss/rubric/realty",
+        "tags": ["realty"]
+    },
+    {
+        "id": "vedomosti_auto",
+        "sourceId": "vedomosti",
+        "name": "Авто",
+        "url": "https://www.vedomosti.ru/rss/rubric/auto",
+        "tags": ["auto"]
+    },
+    {
+        "id": "vedomosti_management",
+        "sourceId": "vedomosti",
+        "name": "Менеджмент",
+        "url": "https://www.vedomosti.ru/rss/rubric/management",
+        "tags": ["management"]
+    },
+    {
+        "id": "vedomosti_lifestyle",
+        "sourceId": "vedomosti",
+        "name": "Стиль жизни",
+        "url": "https://www.vedomosti.ru/rss/rubric/lifestyle",
+        "tags": ["lifestyle"]
+    },
+    {
+        "id": "rbc_main",
+        "sourceId": "rbc",
+        "name": "Все новости",
+        "url": "https://rssexport.rbc.ru/rbcnews/news/30/full.rss",
+        "tags": ["general"]
+    }
+]
