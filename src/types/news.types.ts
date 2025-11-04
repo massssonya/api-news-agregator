@@ -34,16 +34,24 @@ export interface RssConfig {
 
 export interface NewsItem {
     sourceId: string;
-    sourceName: string;
+    // sourceName: string;
     feedId: string;
     title: string | undefined;
     link: string | undefined;
     date: string | undefined;
     description?: string;
-    tags: Tag[];
-    image: {
+    tags: string[];
+    image?: {
         url: string | undefined;
         [key: string]: any;
     } | undefined;
     [key: string]: any;
+}
+
+export interface NewsQuery {
+	feeds?: string[];
+	tags?: string[];
+	search?: string;
+	limit?: number;
+	offset?: number;
 }

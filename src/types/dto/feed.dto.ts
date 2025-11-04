@@ -16,9 +16,9 @@ export type TagDto =
     | ''
 
 export interface FeedDto {
-    id: string;
-    sourceId: string;
-    name: string;
-    url: SVGStringList;
-    tags: TagDto[] | []
+	id: string,
+	sourceId: string,
+	name: string,
+	url: string,
+	tags: string[]
 }
